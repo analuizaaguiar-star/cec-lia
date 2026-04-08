@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@theme {
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --color-background: #0b1229;
+  --color-on-background: #dce1ff;
+  --color-primary: #94ccff;
+  --color-on-primary: #003352;
+  --color-secondary: #b6c4ff;
+  --color-on-secondary: #05297a;
+  --color-surface-container: #181e36;
+  --color-surface-container-low: #141a32;
+  --color-surface-container-high: #222941;
+  --color-surface-container-highest: #2d344c;
+  --color-outline: #8f9099;
+  --color-outline-variant: #45464e;
+  --color-primary-container: #002239;
+  --color-on-primary-container: #358ecc;
+  --color-secondary-container: #264191;
+  --color-on-secondary-container: #9db2ff;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body;
+  }
+}
+
+.glass-panel {
+  background: rgba(24, 30, 54, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.glow-primary {
+  box-shadow: 0 0 20px rgba(148, 204, 255, 0.15);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
